@@ -1,0 +1,1 @@
+Os arquivos pilotos.txt e equipes.txt serão criados automaticamente na primeira execução.
