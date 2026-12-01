@@ -44,15 +44,6 @@ O F1 Manager é uma aplicação Java para gerenciamento de informações de pilo
 4. Clique em **Run** acima do método `main`.
 5. A janela F1 Manager será aberta.
 
-### Pelo terminal (na pasta do projeto)
-No Windows PowerShell, execute:
-
-```powershell
-$arquivos = Get-ChildItem -Recurse src -Filter *.java | ForEach-Object { $_.FullName }
-javac -encoding UTF-8 -d out $arquivos
-java -cp out src.Main
-```
-
 ## 4. Organização das pastas
 
 ```text
